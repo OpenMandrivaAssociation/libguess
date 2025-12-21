@@ -10,6 +10,11 @@ License:	BSD
 Group:		System/Libraries
 Url:		https://www.atheme.org/project/guess
 Source0:	http://distfiles.atheme.org/%{name}-%{version}.tar.bz2
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	pkgconfig(libmowgli)
 
 %description
