@@ -5,10 +5,10 @@
 Summary:	A high-speed character set detection library
 Name:		libguess
 Version:	1.2
-Release:	8
+Release:	9
 License:	BSD
 Group:		System/Libraries
-Url:		https://www.atheme.org/project/guess
+Url:		https://github.com/kaniini/libguess
 Source0:	http://distfiles.atheme.org/%{name}-%{version}.tar.bz2
 BuildRequires:	autoconf
 BuildRequires:	automake
